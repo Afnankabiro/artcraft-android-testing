@@ -31,6 +31,15 @@ files/RAW/damaged files) and [`samples/filmcraft/`](samples/filmcraft/README.md)
 (FilmCraft test clips in several codecs and containers, audio, captions, and
 damaged media), each with a guide to what the files are for and where they came from.
 
+**Easiest way to get them onto a phone or tablet:** download
+[`photocraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/photocraft-samples.zip)
+(26 MB) and/or
+[`filmcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/filmcraft-samples.zip)
+(15 MB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
+unzip on the device, and copy the folder to your test folder. The zips contain
+the same files as `samples/` in this repo, with each app's sample guide inside
+the unzipped folder.
+
 ## License
 
 The handbook and checklists in this repo are MIT-licensed (see `LICENSE`).

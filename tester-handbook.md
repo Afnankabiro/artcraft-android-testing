@@ -18,6 +18,7 @@ own file in this folder, in the same style.
 
 - A **CI build** of the app to test — we will provide it to you. Please test that build, not the version in the ArtCraft Launcher or an already-released version.
 - The **checklist for that app** (one file per app, in this folder).
+- **Sample files** for that app, where its checklist needs them: in this repo under `samples/`, and as one zip per app on the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1) — download the zip for your app, unzip it on your device, and copy the folder to your test folder.
 
 The checklist begins with a short **test record** — fill that in there. There is no separate form to copy.
 

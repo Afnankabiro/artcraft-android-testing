@@ -5,6 +5,12 @@ Copy the files you need to your test device. **Work on copies** — several chec
 overwrite or deliberately damage files, and the copies in this repo should stay
 pristine for the next tester.
 
+**Easiest way to get them:** download
+[`photocraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/photocraft-samples.zip)
+(26 MB) from the samples-v1 release, unzip it on your device, and copy the
+`photocraft-samples` folder to your test folder. It contains everything below
+plus a copy of this guide inside the folder.
+
 ## What's here
 
 | File | What it is | Used for |

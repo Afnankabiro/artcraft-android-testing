@@ -5,6 +5,12 @@ Copy the files you need to your test device. **Work on copies** — some checks
 trim, damage, or overwrite files, and the copies in this repo should stay pristine
 for the next tester.
 
+**Easiest way to get them:** download
+[`filmcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/filmcraft-samples.zip)
+(15 MB) from the samples-v1 release, unzip it on your device, and copy the
+`filmcraft-samples` folder to your test folder. It contains everything below
+plus a copy of this guide inside the folder.
+
 ## What's here
 
 Pattern clips (generated locally with FFmpeg's `testsrc2` video + sine-wave tones —
