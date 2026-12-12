@@ -19,6 +19,7 @@ where they previously lived under `docs/testing/`.
    | WordCraft | [wordcraft-checklist.md](wordcraft-checklist.md) |
    | PhotoCraft | [photocraft-checklist.md](photocraft-checklist.md) |
    | FilmCraft | [filmcraft-checklist.md](filmcraft-checklist.md) |
+   | VectorCraft | [vectorcraft-checklist.md](vectorcraft-checklist.md) |
 
 Each checklist starts with a short Quick check (~20 minutes, every new version),
 followed by the Full check and Extra checks, and a “Things that have broken
@@ -27,15 +28,19 @@ before” list distilled from real bug reports.
 ## Sample files
 
 Sample files live in [`samples/`](samples/README.md) (PhotoCraft photos/layered
-files/RAW/damaged files) and [`samples/filmcraft/`](samples/filmcraft/README.md)
+files/RAW/damaged files), [`samples/filmcraft/`](samples/filmcraft/README.md)
 (FilmCraft test clips in several codecs and containers, audio, captions, and
-damaged media), each with a guide to what the files are for and where they came from.
+damaged media), and [`samples/vectorcraft/`](samples/vectorcraft/README.md)
+(VectorCraft native example drawings, SVG/PDF/EPS versions, and damaged files),
+each with a guide to what the files are for and where they came from.
 
 **Easiest way to get them onto a phone or tablet:** download
 [`photocraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/photocraft-samples.zip)
-(26 MB) and/or
+(26 MB),
 [`filmcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/filmcraft-samples.zip)
-(15 MB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
+(15 MB), and/or
+[`vectorcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/vectorcraft-samples.zip)
+(132 KB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
 unzip on the device, and copy the folder to your test folder. The zips contain
 the same files as `samples/` in this repo, with each app's sample guide inside
 the unzipped folder.
