@@ -1,0 +1,4 @@
+# Tester submission zips (completed checklists + attachments) must never be committed
+*.zip
+.DS_Store
+Thumbs.db

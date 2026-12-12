@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f4ecd8"/>
+  <rect x="60" y="60" width="300" height="200" rx="18" fill="#2e6fb7"/>
+  <circle cx="560" cy="180" r="90" fill="#e07b24"/>
+  <polygon points="400,330 490,480 310,480" fill="#3f9e4d"/>
+  <line x1="60" y1="520" x2="740" y2="520" stroke="#333333" stroke-width="6" stroke-dasharray="18 10"/>
+  <text x="60" y="300" font-family="sans-serif" font-size="44" fill="#222222">PhotoCraft sample</text>
+  <text x="60" y="350" font-family="sans-serif" font-size="24" fill="#555555">Shapes, lines and text for the vector checks.</text>
+</svg>
