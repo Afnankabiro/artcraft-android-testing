@@ -1,0 +1,7 @@
+1
+00:00:00,500 --> 00:00:02,500
+First sample caption line.
+
+2
+00:00:03,000 --> 00:00:05,500
+Second caption — check this appears on clip-a at about 3 seconds.

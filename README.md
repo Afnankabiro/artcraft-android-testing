@@ -18,6 +18,7 @@ where they previously lived under `docs/testing/`.
    |---|---|
    | WordCraft | [wordcraft-checklist.md](wordcraft-checklist.md) |
    | PhotoCraft | [photocraft-checklist.md](photocraft-checklist.md) |
+   | FilmCraft | [filmcraft-checklist.md](filmcraft-checklist.md) |
 
 Each checklist starts with a short Quick check (~20 minutes, every new version),
 followed by the Full check and Extra checks, and a “Things that have broken
@@ -25,9 +26,10 @@ before” list distilled from real bug reports.
 
 ## Sample files
 
-PhotoCraft sample files (photos, layered PSD/ORA files, a camera RAW file,
-large and damaged test files) live in [`samples/`](samples/README.md), with a
-guide to what each file is for and where it came from.
+Sample files live in [`samples/`](samples/README.md) (PhotoCraft photos/layered
+files/RAW/damaged files) and [`samples/filmcraft/`](samples/filmcraft/README.md)
+(FilmCraft test clips in several codecs and containers, audio, captions, and
+damaged media), each with a guide to what the files are for and where they came from.
 
 ## License
 
