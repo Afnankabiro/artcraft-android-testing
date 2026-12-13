@@ -31,8 +31,8 @@ and include a screenshot or short video in your zip (see handbook) when one is r
 | **Ready to release?** Yes / No | |
 
 **Before you start — prepare these device states** (recipes in
-[`samples/launcher/README.md`](samples/launcher/README.md); the snapshot
-`app-catalog.json` there is for comparing catalog entries):
+[`samples/launcher/README.md`](samples/launcher/README.md), which links the live
+app catalog in the main repo for comparing catalog entries):
 
 - One small catalog app that is **not installed** on this device/profile.
 - One catalog app **installed and up to date**, and (if you can) one **installed from an older release** so an update is pending.
@@ -82,7 +82,7 @@ If any of these fail, that's a serious problem — see the handbook and tell us 
 ### 2. Browsing the catalog, search, and app details
 
 - [ ] **Sections:** Official and Community sections show their apps; collapsing/expanding a section works and the list reflows correctly; a narrow window (split screen, small DeX window) switches to the compact/mobile layout without clipping buttons off the right edge.
-- [ ] **Every entry has its real icon, name, and tagline** — spot-check five entries across both sections, including **ProCraft** and **CapCraft** (their source projects were renamed recently: both entries must install successfully in section 5, and their detail links must not point at dead pages). Compare against `samples/launcher/app-catalog.json`: no catalog app missing entirely, none duplicated in both sections.
+- [ ] **Every entry has its real icon, name, and tagline** — spot-check five entries across both sections, including **ProCraft** and **CapCraft** (their source projects were renamed recently: both entries must install successfully in section 5, and their detail links must not point at dead pages). Compare against the live catalog in the main repo ([`app-catalog.json`](https://github.com/MostafaXS1/artcraft-android/blob/main/launcher/apps/artcraft-launcher-android/app-catalog.json)): no catalog app missing entirely, none duplicated in both sections.
 - [ ] **Search:** typing a name fragment finds the app; searching by tagline words (for example “video” or “photo”) finds matching apps with their details visible; a nonsense search shows a clear empty-result state (not a blank screen or crash); clearing the search restores the full list. Search works with the on-screen keyboard **and** a real keyboard, including accented/CJK characters where your keyboard offers them.
 - [ ] **Categories/filters** (if this build shows them): each category filters to its apps correctly, “all” restores everything, and the active filter is obvious.
 - [ ] **App details:** opening an app's entry shows the correct description, latest version/size where shown, and working links (source project page, releases page) that open the right place in the browser. **NoteCraft** must appear in the Official section (it moved there recently), not missing or duplicated as community.

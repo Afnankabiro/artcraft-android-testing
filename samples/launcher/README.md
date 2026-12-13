@@ -2,22 +2,32 @@
 
 The launcher doesn't need media files — its "sample data" is **device state**:
 which apps are installed, whether the launcher may install apps, and interrupted
-install prompts. This folder holds a catalog snapshot plus recipes for preparing
-each state the [Launcher checklist](../../launcher-checklist.md) asks about.
+install prompts. This folder holds recipes for preparing each state the
+[Launcher checklist](../../launcher-checklist.md) asks about, plus a link to the
+live app catalog (below).
+
+**Get the catalog:** pull it **directly from the main repo** —
+[view `app-catalog.json` on GitHub](https://github.com/MostafaXS1/artcraft-android/blob/main/launcher/apps/artcraft-launcher-android/app-catalog.json)
+or [download the raw file](https://raw.githubusercontent.com/MostafaXS1/artcraft-android/main/launcher/apps/artcraft-launcher-android/app-catalog.json).
+We deliberately do **not** keep a copy in this repo: a copied snapshot would go
+stale the next time the catalog changes upstream.
+
 **Easiest way to get these files:** download
 [`launcher-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/launcher-samples.zip)
 from the samples-v1 release, unzip on your device, and keep the folder with your
-test files. (The zip is added to that release alongside the other apps' samples.)
+test files. The zip's catalog copy was pulled directly from the main repo when
+the zip was made — for anything newer, use the links above.
 
-## Snapshot in this folder
+## The app catalog (pulled directly from the main repo)
 
 | File | What it is | Used for |
 |---|---|---|
-| `app-catalog.json` | Copy of the app catalog shipped in the current launcher build (45 apps: 17 official, 28 community), taken from the `artcraft-android` repo's `launcher/apps/artcraft-launcher-android/app-catalog.json` | Comparing on-device catalog entries against a known snapshot — names, sections (official/community), and source repos, including ProCraft (`bearcraft-studios/procraft`) and CapCraft (`bearcraft-studios/capcraft-android`) — checklist §2 and §10 |
+| [`app-catalog.json`](https://github.com/MostafaXS1/artcraft-android/blob/main/launcher/apps/artcraft-launcher-android/app-catalog.json) (in the main repo, not copied here) | The live app catalog shipped in the current launcher build (recently counted at 45 apps: 17 official, 28 community — it grows as apps are added) | Comparing on-device catalog entries against the source of truth — names, sections (official/community), and source repos, including ProCraft (`bearcraft-studios/procraft`) and CapCraft (`bearcraft-studios/capcraft-android`) — checklist §2 |
 
-The catalog on your device may legitimately be newer than this snapshot (the
-launcher checks for updates). Flag entries that are *missing, duplicated in both
-sections, or pointing at the wrong place* — being newer is fine.
+The catalog on your device may legitimately be newer than a copy you downloaded
+earlier (the launcher checks for updates, and the main repo's catalog changes
+there first). Flag entries that are *missing, duplicated in both sections, or
+pointing at the wrong place* — being newer than your download is fine.
 
 ## Device-state recipes (prepare before the Full check)
 
@@ -49,7 +59,8 @@ warns you) — only uninstall apps whose data you don't need.
 
 ## Where this came from (licenses)
 
-`app-catalog.json` is this project's own catalog data, copied from the
-`artcraft-android` repo (MIT-licensed there; see that repo's `LICENSE`). It is a
-snapshot for test comparison only — the launcher on your device is the authority
-for what it actually lists.
+There is no catalog copy in this repo to license: `app-catalog.json` lives in
+the [`artcraft-android`](https://github.com/MostafaXS1/artcraft-android) repo
+(MIT-licensed there; see that repo's `LICENSE`) and is pulled from there
+directly. Downloaded copies are for test comparison only — the launcher on
+your device is the authority for what it actually lists.

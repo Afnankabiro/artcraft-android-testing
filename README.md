@@ -33,8 +33,7 @@ files/RAW/damaged files), [`samples/filmcraft/`](samples/filmcraft/README.md)
 (FilmCraft test clips in several codecs and containers, audio, captions, and
 damaged media), [`samples/vectorcraft/`](samples/vectorcraft/README.md)
 (VectorCraft native example drawings, SVG/PDF/EPS versions, and damaged files),
-and [`samples/launcher/`](samples/launcher/README.md) (Launcher catalog snapshot
-and device-state recipes — the launcher's "samples" are app install states, not media files),
+and [`samples/launcher/`](samples/launcher/README.md) (Launcher device-state recipes, with the app catalog pulled directly from the main repo — the launcher's "samples" are app install states, not media files),
 each with a guide to what the files are for and where they came from.
 
 **Easiest way to get them onto a phone or tablet:** download
