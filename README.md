@@ -21,6 +21,7 @@ where they previously lived under `docs/testing/`.
    | FilmCraft | [filmcraft-checklist.md](filmcraft-checklist.md) |
    | VectorCraft | [vectorcraft-checklist.md](vectorcraft-checklist.md) |
    | ArtCraft Launcher | [launcher-checklist.md](launcher-checklist.md) |
+   | GridCraft | [gridcraft-checklist.md](gridcraft-checklist.md) |
 
 Each checklist starts with a short Quick check (~20 minutes, every new version),
 followed by the Full check and Extra checks, and a “Things that have broken
@@ -34,6 +35,7 @@ files/RAW/damaged files), [`samples/filmcraft/`](samples/filmcraft/README.md)
 damaged media), [`samples/vectorcraft/`](samples/vectorcraft/README.md)
 (VectorCraft native example drawings, SVG/PDF/EPS versions, and damaged files),
 and [`samples/launcher/`](samples/launcher/README.md) (Launcher device-state recipes, with the app catalog pulled directly from the main repo — the launcher's "samples" are app install states, not media files),
+plus [`samples/gridcraft/`](samples/gridcraft/README.md) (GridCraft workbooks in XLSX/XLS/ODS/CSV/TSV, a chart workbook, a big-workbook performance sample, and damaged files),
 each with a guide to what the files are for and where they came from.
 
 **Easiest way to get them onto a phone or tablet:** download
@@ -44,7 +46,9 @@ each with a guide to what the files are for and where they came from.
 [`vectorcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/vectorcraft-samples.zip)
 (132 KB), and
 [`launcher-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/launcher-samples.zip)
-(5 KB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
+(5 KB), and
+[`gridcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/gridcraft-samples.zip)
+(167 KB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
 unzip on the device, and copy the folder to your test folder. The zips contain
 the same files as `samples/` in this repo, with each app's sample guide inside
 the unzipped folder.
