@@ -20,6 +20,7 @@ where they previously lived under `docs/testing/`.
    | PhotoCraft | [photocraft-checklist.md](photocraft-checklist.md) |
    | FilmCraft | [filmcraft-checklist.md](filmcraft-checklist.md) |
    | VectorCraft | [vectorcraft-checklist.md](vectorcraft-checklist.md) |
+   | ArtCraft Launcher | [launcher-checklist.md](launcher-checklist.md) |
 
 Each checklist starts with a short Quick check (~20 minutes, every new version),
 followed by the Full check and Extra checks, and a “Things that have broken
@@ -27,11 +28,13 @@ before” list distilled from real bug reports.
 
 ## Sample files
 
-Sample files live in [`samples/`](samples/README.md) (PhotoCraft photos/layered
+Sample files and test-state recipes live in [`samples/`](samples/README.md) (PhotoCraft photos/layered
 files/RAW/damaged files), [`samples/filmcraft/`](samples/filmcraft/README.md)
 (FilmCraft test clips in several codecs and containers, audio, captions, and
-damaged media), and [`samples/vectorcraft/`](samples/vectorcraft/README.md)
+damaged media), [`samples/vectorcraft/`](samples/vectorcraft/README.md)
 (VectorCraft native example drawings, SVG/PDF/EPS versions, and damaged files),
+and [`samples/launcher/`](samples/launcher/README.md) (Launcher catalog snapshot
+and device-state recipes — the launcher's "samples" are app install states, not media files),
 each with a guide to what the files are for and where they came from.
 
 **Easiest way to get them onto a phone or tablet:** download
@@ -40,7 +43,9 @@ each with a guide to what the files are for and where they came from.
 [`filmcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/filmcraft-samples.zip)
 (15 MB), and/or
 [`vectorcraft-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/vectorcraft-samples.zip)
-(132 KB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
+(132 KB), and
+[`launcher-samples.zip`](https://github.com/Afnankabiro/artcraft-android-testing/releases/download/samples-v1/launcher-samples.zip)
+(5 KB) from the [samples-v1 release](https://github.com/Afnankabiro/artcraft-android-testing/releases/tag/samples-v1),
 unzip on the device, and copy the folder to your test folder. The zips contain
 the same files as `samples/` in this repo, with each app's sample guide inside
 the unzipped folder.

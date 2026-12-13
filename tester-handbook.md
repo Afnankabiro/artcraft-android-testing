@@ -11,6 +11,7 @@ mark the checklist, and how to send it back to us.
 - [PhotoCraft checklist](photocraft-checklist.md)
 - [FilmCraft checklist](filmcraft-checklist.md)
 - [VectorCraft checklist](vectorcraft-checklist.md)
+- [ArtCraft Launcher checklist](launcher-checklist.md)
 
 More apps will be added to this list as their checklists are written. Each app has its
 own file in this folder, in the same style.
