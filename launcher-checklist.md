@@ -214,3 +214,47 @@ on a rushed Quick-check run:
 
 When a new problem like this slips into a release, add one plain line here in the same
 change that fixes it, so it can be re-checked forever.
+
+---
+
+## Advanced help — debugging with a computer (only if we ask you for it)
+
+Most testers can skip this section completely. It is only for when we ask you for a
+**log** (a diary the app writes to itself while it runs) to help find a problem, or
+when you already use these tools. You need a computer with Android debugging tools
+(`adb`, usually part of the Android SDK platform-tools) and USB debugging turned on
+(**Settings → System → Developer options → USB debugging** — on many phones you first
+tap **Build number** seven times in **Settings → About** to reveal Developer options).
+Accept the “Allow USB debugging?” prompt on the device when you connect it.
+
+Only do these steps when we ask, and only with made-up test files: logs can contain
+file names and paths, so remove anything private before sending one to us, and never
+include passwords in a log.
+
+1. **Install or update the CI build from the computer** (instead of tapping the file):
+   ```sh
+   adb install -r path/to/artcraft-launcher-ci.apk
+   ```
+2. **Capture a log of the problem:** clear the old entries, reproduce the problem,
+   note the time it happened, then stop the capture with Ctrl-C:
+   ```sh
+   adb logcat -c
+   adb logcat > launcher-logcat.txt
+   ```
+3. **Screenshot from the computer** (optional): `adb exec-out screencap -p > screen.png`
+4. **Close the ArtCraft Launcher completely** (some checks use this; it keeps saved data):
+   `adb shell am force-stop com.artcraft.launcher`
+5. **Start the launcher's data completely fresh — only if we ask:**
+   `adb shell pm clear com.artcraft.launcher`
+   *Warning: this deletes settings and the catalog cache; installed apps themselves are not removed.*
+
+**What to look for in launcher logs — especially for install problems:** the launcher
+now logs each step of an install/update attempt. Search the log file around the time
+you noted for `Updater`, `install`, `permission`, and the name of the app you were
+installing — the sequence should show the download finishing, the install session
+starting, and the prompt/status being received. Where that sequence stops (for example
+permission missing, session never starting, or no status received after committing)
+tells us where your attempt got stuck. When we ask for logs, put `launcher-logcat.txt`
+in the same zip as your completed checklist (see handbook) and write beside the affected
+checklist line the date and time, the app you were installing/updating, and every step
+you took (including leaving and returning to the launcher), so we can find it in the log.

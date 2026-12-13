@@ -399,3 +399,44 @@ above, but re-check them even on a rushed Quick-check run:
 
 When a new problem like this slips into a release, add one plain line here in the same
 change that fixes it, so it can be re-checked forever.
+
+---
+
+## Advanced help — debugging with a computer (only if we ask you for it)
+
+Most testers can skip this section completely. It is only for when we ask you for a
+**log** (a diary the app writes to itself while it runs) to help find a problem, or
+when you already use these tools. You need a computer with Android debugging tools
+(`adb`, usually part of the Android SDK platform-tools) and USB debugging turned on
+(**Settings → System → Developer options → USB debugging** — on many phones you first
+tap **Build number** seven times in **Settings → About** to reveal Developer options).
+Accept the “Allow USB debugging?” prompt on the device when you connect it.
+
+Only do these steps when we ask, and only with made-up test files: logs can contain
+file names and paths, so remove anything private before sending one to us, and never
+include real document passwords or real photo contents in a log.
+
+1. **Install or update the CI build from the computer** (instead of tapping the file):
+   ```sh
+   adb install -r path/to/photocraft-ci.apk
+   ```
+2. **Capture a log of the problem:** clear the old entries, reproduce the problem,
+   note the time it happened, then stop the capture with Ctrl-C:
+   ```sh
+   adb logcat -c
+   adb logcat > photocraft-logcat.txt
+   ```
+3. **Screenshot from the computer** (optional): `adb exec-out screencap -p > screen.png`
+4. **Close PhotoCraft completely** (some checks use this; it keeps saved data):
+   `adb shell am force-stop com.artcraft.photocraft`
+5. **Start PhotoCraft's data completely fresh — only if we ask:**
+   `adb shell pm clear com.artcraft.photocraft`
+   *Warning: this deletes settings, recent files, presets, and recovery copies.*
+
+**What to look for in PhotoCraft logs:** search the log file around the time you noted
+for `photocraft`, `error`, `failed`, and the test file's name — especially lines about
+importing/opening pictures, saving projects, exporting, the file-choosing screens, or
+the moment a freeze/crash happened. When we ask for logs, put
+`photocraft-logcat.txt` in the same zip as your completed checklist (see handbook) and
+write beside the affected checklist line the date and time the problem happened, so we
+can find it in the log.
