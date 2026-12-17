@@ -23,6 +23,7 @@ where they previously lived under `docs/testing/`.
    | ArtCraft Launcher | [launcher-checklist.md](launcher-checklist.md) |
    | GridCraft | [gridcraft-checklist.md](gridcraft-checklist.md) |
    | EffectCraft | [effectcraft-checklist.md](effectcraft-checklist.md) |
+   | DeckCraft | [deckcraft-checklist.md](deckcraft-checklist.md) |
 
 Each checklist starts with a short Quick check (~20 minutes, every new version),
 followed by the Full check and Extra checks, and a “Things that have broken

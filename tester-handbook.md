@@ -14,6 +14,7 @@ mark the checklist, and how to send it back to us.
 - [ArtCraft Launcher checklist](launcher-checklist.md)
 - [GridCraft checklist](gridcraft-checklist.md)
 - [EffectCraft checklist](effectcraft-checklist.md)
+- [DeckCraft checklist](deckcraft-checklist.md)
 
 More apps will be added to this list as their checklists are written. Each app has its
 own file in this folder, in the same style.
